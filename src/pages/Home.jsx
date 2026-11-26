@@ -27,11 +27,13 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
             className="w-full text-center sm:text-left text-ink/85 text-base sm:text-lg leading-relaxed"
           >
-            Andari is a filmmaker and painter. He was born in Mount Lebanon and
-            raised in California. His work explores the relationship between
-            art and non dual philosophy (and the science of consciousness). He
-            is an alumnus of the University of California, Los Angeles and New
-            York University.
+            Andari is an independent writer, director, and producer whose films
+            examine the interplay between visual art, non-dual philosophy, and
+            the science of consciousness. Born in Mount Lebanon and raised in
+            California, he studied international development at the University
+            of California, Los Angeles and urban planning at New York
+            University. Andari is a member of the Emerald Army for the
+            Liberation of Cows.
           </motion.p>
 
           {/* Primary nav */}
@@ -45,6 +47,9 @@ export default function Home() {
               selected works:
             </span>
             <div className="flex flex-wrap items-center justify-center gap-4">
+              {/* Paintings — hidden for now; may come back later. The
+                  /paintings route is disabled in App.jsx to match. */}
+              {/*
               <Link
                 to="/paintings"
                 data-cursor-hover
@@ -52,6 +57,7 @@ export default function Home() {
               >
                 paintings
               </Link>
+              */}
               <Link
                 to="/films"
                 data-cursor-hover
