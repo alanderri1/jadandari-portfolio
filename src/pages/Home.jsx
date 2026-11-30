@@ -28,12 +28,11 @@ export default function Home() {
             className="w-full text-center sm:text-left text-ink/85 text-base sm:text-lg leading-relaxed"
           >
             Andari is an independent writer, director, and producer whose films
-            examine the interplay between visual art, non-dual philosophy, and
-            the science of consciousness. Born in Mount Lebanon and raised in
-            California, he studied international development at the University
-            of California, Los Angeles and urban planning at New York
-            University. Andari is a member of the Emerald Army for the
-            Liberation of Cows.
+            examine the interplay between art, non-dual philosophy, and the
+            science of consciousness. He was born in Mount Lebanon and raised
+            in California. Andari studied international development at the
+            University of California, Los Angeles and urban planning at New
+            York University.
           </motion.p>
 
           {/* Primary nav */}
@@ -43,9 +42,12 @@ export default function Home() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="flex flex-col items-center gap-3"
           >
+            {/* "selected works:" label — hidden now that the button itself
+                reads "selected films":
             <span className="text-sm tracking-[0.15em] text-ink/60">
               selected works:
             </span>
+            */}
             <div className="flex flex-wrap items-center justify-center gap-4">
               {/* Paintings — hidden for now; may come back later. The
                   /paintings route is disabled in App.jsx to match. */}
@@ -63,7 +65,7 @@ export default function Home() {
                 data-cursor-hover
                 className="px-10 py-3.5 rounded-full bg-ink text-canvas text-sm tracking-[0.15em] hover:bg-accent transition-colors"
               >
-                films
+                selected films
               </Link>
             </div>
           </motion.div>

@@ -50,11 +50,23 @@ export default function VideoCard({ film, delay = 0 }) {
           )}
         </div>
         <div className="p-4 sm:p-5">
+          {/* Role is intentionally not rendered. Earlier versions showed it
+              above the description, with and without the year:
           <p className="text-sm text-ink/60">
             {film.role} &middot; {film.year}
           </p>
+          <p className="text-sm text-ink/60">{film.role}</p>
+          */}
           {film.description && (
             <p className="mt-3 text-sm text-ink/70 leading-relaxed">{film.description}</p>
+          )}
+          {/* Year sits last — a quiet timestamp closing the card, set off by a
+              hairline rule so it reads as a caption rather than part of the copy. */}
+          {film.year && (
+            <p className="mt-4 flex items-center gap-3 text-xs tracking-[0.25em] text-ink/45">
+              <span aria-hidden="true" className="h-px w-6 bg-ink/25" />
+              {film.year}
+            </p>
           )}
         </div>
       </div>
